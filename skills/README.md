@@ -2,21 +2,21 @@
 
 Reusable AI agent skills following the SKILL.md standard
 
-**130** entries across **9** categories.
+**134** entries across **9** categories.
 
 ## Categories
 
-- **Development** (36)
+- **Development** (38)
 - **Productivity** (22)
-- **Design** (15)
-- **Content** (15)
+- **Design** (16)
+- **Content** (16)
 - **Marketing** (13)
 - **Data** (11)
 - **DevOps** (9)
 - **Testing** (6)
 - **Security** (3)
 
-## All 130 skills
+## All 134 skills
 
 | Name                                             | Category     | Description                                                                                                                                                                                                                                      | Source                                                                                                          | Badges                                                                                                                                                                                                                                         |
 | ------------------------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -150,6 +150,10 @@ Reusable AI agent skills following the SKILL.md standard
 | YouTube Transcript                               | Data         | Fetches YouTube transcripts for videos, playlists, channels or searches as text, timestamped segments or RAG-ready chunks via a paid Apify Actor.                                                                                                | [Plainprobe/plainprobe-skills](https://github.com/Plainprobe/plainprobe-skills)                                 | ![Stars](https://img.shields.io/github/stars/Plainprobe/plainprobe-skills?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/Plainprobe/plainprobe-skills?style=flat)                                 |
 | FirstSales                                       | Marketing    | Runs FirstSales cold email work through its CLI: campaign results, contacts, reply inbox and lead signals, with each write shown as a dry run first.                                                                                             | [firstsalesio/firstsales-skills](https://github.com/firstsalesio/firstsales-skills)                             | ![Stars](https://img.shields.io/github/stars/firstsalesio/firstsales-skills?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/firstsalesio/firstsales-skills?style=flat)                             |
 | Mova UI                                          | Design       | Agent skill (skills/mova-ui/SKILL.md) and offline source-copy CLI for 220+ MIT-licensed interactive React motion components and View Transitions effects.                                                                                        | [Undertone0809/mova-ui](https://github.com/Undertone0809/mova-ui)                                               | ![Stars](https://img.shields.io/github/stars/Undertone0809/mova-ui?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/Undertone0809/mova-ui?style=flat)                                               |
+| open-mograph                                     | Content      | Six agent skills that turn a brief into editable motion graphics with Remotion, Three.js and HTML Canvas.                                                                                                                                        | [Chrixtia/open-mograph](https://github.com/Chrixtia/open-mograph)                                               | ![Stars](https://img.shields.io/github/stars/Chrixtia/open-mograph?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/Chrixtia/open-mograph?style=flat)                                               |
+| Spiral                                           | Development  | Ranks the self-improvement loops worth building in a code repo, or says none is.                                                                                                                                                                 | [krautdawg/spiral-self-improvement-loops](https://github.com/krautdawg/spiral-self-improvement-loops)           | ![Stars](https://img.shields.io/github/stars/krautdawg/spiral-self-improvement-loops?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/krautdawg/spiral-self-improvement-loops?style=flat)           |
+| dopedesign                                       | Design       | Agent skill that designs and builds a website from a one-line brief, with notes for 17 kinds of site and a Node script that picks layout, palette, type and motion.                                                                              | [cheesesocrates/dopedesign](https://github.com/cheesesocrates/dopedesign)                                       | ![Stars](https://img.shields.io/github/stars/cheesesocrates/dopedesign?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/cheesesocrates/dopedesign?style=flat)                                       |
+| Jarbird Cost Guard                               | Development  | Read-only agent skill that compares live OpenRouter list prices with Jarbird relay prices, including cache-aware break-even and Zero Data Retention checks, using public GET endpoints only.                                                     | [elevenyellow/openrouter-vs-jarbird-live](https://github.com/elevenyellow/openrouter-vs-jarbird-live)           | ![Stars](https://img.shields.io/github/stars/elevenyellow/openrouter-vs-jarbird-live?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/elevenyellow/openrouter-vs-jarbird-live?style=flat)           |
 
 ---
 
